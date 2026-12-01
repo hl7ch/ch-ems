@@ -3,7 +3,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 ### v2.0.0 (unreleased)
 
 #### Changed / Updated
-* Update dependencies: CH Core 7.0.0-ballot -> current (7.0.0), CH Term 3.4.x -> current (3.5.x), hl7.terminology.r4 7.1.0 -> 7.5.0
+* Update dependencies: CH Core 7.0.0-ballot -> current (7.0.0), CH Term 3.4.x -> current (3.5.x), hl7.terminology.r4 7.1.0 -> 7.4.0
 * [#50](https://github.com/hl7ch/ch-ems/issues/50): Clarify the mustSupport definition: an element may only be omitted if it has a minimum cardinality of 0
 * [#74](https://github.com/hl7ch/ch-ems/issues/74): Fix typo in IVR code for "Stridor rechts" (`100076` → `1000076`)
 * [#71](https://github.com/hl7ch/ch-ems/issues/71), [#72](https://github.com/hl7ch/ch-ems/issues/72): Use English only for the short descriptions in the StructureDefinitions (profiles and logical model); multilingual descriptions listing all languages (e.g. Composition section titles) are kept
