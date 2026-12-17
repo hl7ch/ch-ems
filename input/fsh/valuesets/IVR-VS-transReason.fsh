@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVStransReason"
 * title = "IVR Transport Reason"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of triggers for a mission."
 * immutable = false

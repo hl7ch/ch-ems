@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSyesNoUnknown"
 * title = "IVR Yes/No/Unknown"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of answers (yes/no/unknown)."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

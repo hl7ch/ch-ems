@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "Ech0207transDisinfection"
 * title = "IVR Transport Unit Disinfection"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of methods for cleaning and disinfecting the rescue device."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

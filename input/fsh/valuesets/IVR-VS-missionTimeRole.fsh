@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSmissionTimeRole"
 * title = "IVR Mission Time Role"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of defined status times."
 * immutable = false

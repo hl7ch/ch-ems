@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSsize"
 * title = "IVR Size"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the size of an object compared to normal."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

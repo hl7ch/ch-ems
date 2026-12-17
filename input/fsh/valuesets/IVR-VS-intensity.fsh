@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSintensity"
 * title = "IVR Intensity"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of pulse strengths."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

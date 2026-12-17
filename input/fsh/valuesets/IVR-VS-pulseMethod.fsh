@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSPulseMethod"
 * title = "IVR Pulse Method"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of methods for assessing heart function."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSurg_adequate"
 * title = "IVR Urgency Adequate"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of assessments of the priority of the mission set by the emergency call center."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

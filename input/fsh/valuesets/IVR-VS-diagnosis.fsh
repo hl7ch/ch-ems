@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSdiagnosis"
 * title = "IVR Diagnosis"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the IVR diagnoses (working diagnoses of the emergency medical service), as a parallel possibility to the ICD-10 code. Where a SNOMED CT concept fits, the diagnosis is coded with SNOMED CT; otherwise it is an IVR code. The IVR list groups the diagnoses in four levels (type, localisation, IVR-IAS grouping, leading symptom and working diagnosis); this value set contains the diagnoses of level 4. The body region of an injury is not part of the diagnosis, it is recorded separately with the value set IVR Body Region."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

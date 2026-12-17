@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSdeathManner"
 * title = "IVR Death Manner"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of possible causes of death."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

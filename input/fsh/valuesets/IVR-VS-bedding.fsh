@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "ECH0207bedding"
 * title = "IVR Transport Bedding"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of possible positions of the patient during the mission."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

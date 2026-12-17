@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSevent"
 * title = "IVR Event"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of emergency events."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

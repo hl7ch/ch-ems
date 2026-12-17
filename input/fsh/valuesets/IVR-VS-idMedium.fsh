@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSidMedium"
 * title = "IVR Identification Medium"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of identification medium."
 * immutable = false

@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "PreTreatmen"
 * title = "IVR Pretreatment"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of persons who performed pretreatment."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSformation"
 * title = "IVR Formation"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the formation of rescue personnel."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

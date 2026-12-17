@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "Ech0207InfectPersPrecaution"
 * title = "IVR Infection Transport Precaution Personnel"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of precautions to be taken by staff when transporting infected persons."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

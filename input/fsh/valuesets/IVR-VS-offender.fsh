@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSoffender"
 * title = "IVR Offender"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of attackers on the rescue staff."
 * compose.include[0].system = "http://snomed.info/sct"

@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSpressureMethod"
 * title = "IVR Blood Pressure Method"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of methods for measuring the blood pressure."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

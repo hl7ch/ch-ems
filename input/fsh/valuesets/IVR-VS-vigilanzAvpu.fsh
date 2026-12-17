@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "Vigilanzavpu"
 * title = "IVR Vigilanz (AVPU)"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the states of vigilance of a patient (AVPU)."
 * immutable = false

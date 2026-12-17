@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSbodyRegion"
 * title = "IVR Body Region"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the body regions of the IVR diagnosis list. The body region is recorded in addition to a traumatological diagnosis (type of injury), e.g. closed fracture of the forearm. Where a SNOMED CT body structure fits, the body region is coded with SNOMED CT; otherwise it is an IVR code."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"
