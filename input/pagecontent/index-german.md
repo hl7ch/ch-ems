@@ -9,7 +9,7 @@ Dieses Austauschformat ist vom Verein eCH unter der Nummer [eCH-0207](https://ww
 
 </div>
 
-**Herunterladen**: Sie können diesen Implementierungsleitfaden im npm-Format von [hier](package.tgz) herunterladen.
+**Herunterladen**: Sie können diesen Implementierungsleitfaden im npm-Format von [hier](../package.tgz) herunterladen.
 
 **Identifizierung**: OID: 2.16.756.5.30.1.143.1.1    
 

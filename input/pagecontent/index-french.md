@@ -10,7 +10,7 @@ Ce format d’échange est défini comme standard par l’association eCH sous l
 
 </div>
 
-**Télécharger**: Vous pouvez télécharger ce guide de mise en œuvre au format npm à partir d'[ici](package.tgz).
+**Télécharger**: Vous pouvez télécharger ce guide de mise en œuvre au format npm à partir d'[ici](../package.tgz).
 
 **Identification**: OID: 2.16.756.5.30.1.143.1.1    
 
