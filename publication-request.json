@@ -1,6 +1,5 @@
 {
   "package-id": "ch.fhir.ig.ch-ems",
-  "ci-build": "https://build.fhir.org/ig/hl7ch/ch-ems",
   "version": "2.0.0",
   "path": "http://fhir.ch/ig/ch-ems/2.0.0",
   "mode": "milestone",
