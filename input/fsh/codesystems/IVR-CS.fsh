@@ -2,7 +2,7 @@ CodeSystem: IVRCodeSystem
 Id: IVR
 Title: "IVR Codes"
 Description: "Code system containing concepts defined by IVR."
-* ^status = #draft
+* ^status = #active
 * ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete

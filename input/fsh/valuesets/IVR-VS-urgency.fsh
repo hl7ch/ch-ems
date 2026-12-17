@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "Urgency"
 * title = "IVR Urgency"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the mission's priorities."
 * immutable = false

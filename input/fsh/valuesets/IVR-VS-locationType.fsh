@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSlocationType"
 * title = "IVR Location Type"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of event locations."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

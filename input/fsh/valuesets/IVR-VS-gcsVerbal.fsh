@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "GcsVerbal"
 * title = "IVR GCS Verbal Response"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of GCS observations of the verbal response."
 * compose.include[0].system = "http://snomed.info/sct"

@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSambulanceType"
 * title = "IVR Ambulance Type"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of possible rescue devices."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

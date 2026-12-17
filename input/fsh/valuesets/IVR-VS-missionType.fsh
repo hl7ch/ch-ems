@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "MissionType"
 * title = "IVR Mission Type"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of the missions."
 * immutable = false

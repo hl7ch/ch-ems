@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSeyeForm"
 * title = "IVR Eye Form"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of shapes of the pupils."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

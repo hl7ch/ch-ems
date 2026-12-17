@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSviolenceResult"
 * title = "IVR Violence Result"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the consequences of violence against emergency service personnel."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

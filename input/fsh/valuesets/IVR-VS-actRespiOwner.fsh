@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "ActRespiOwner"
 * title = "IVR Owner"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of owners of tools."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

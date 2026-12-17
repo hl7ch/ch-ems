@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "NACA"
 * title = "IVR NACA"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of NACA score states."
 * immutable = false

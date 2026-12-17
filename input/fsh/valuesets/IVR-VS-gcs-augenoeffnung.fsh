@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "GcsAugenoeffnung"
 * title = "IVR GCS Eye Opening"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of GCS observations of the eye opening."
 * compose.include[0].system = "http://snomed.info/sct"
