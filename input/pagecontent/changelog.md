@@ -1,6 +1,6 @@
 All significant changes to this FHIR implementation guide will be documented on this page.  
 
-### STU 2 (2026-12-17)
+### STU 2 (2026-12-18)
 
 #### Changed / Updated
 * Update dependencies: CH Core 7.0.0-ballot -> 7.0.0, CH Term 3.4.x -> 3.5.x, hl7.terminology.r4 7.1.0 -> 7.5.0
