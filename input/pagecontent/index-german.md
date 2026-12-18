@@ -3,11 +3,7 @@ Dieser FHIR-Implementierungsleitfaden definiert einen standardisierten Informati
 Das Projekt steht unter der Patronat des "Interverbandes für Rettungswesen".    
 Dieses Austauschformat ist vom Verein eCH unter der Nummer [eCH-0207](https://www.ech.ch/de/ech/ech-0207/) sowie von der HL7 Benutzergruppe Schweiz unter dem Namen [CH EMS](https://fhir.ch/) als Standard festgelegt.
 
-<div markdown="1" class="stu-note">
-
 [Wesentliche Änderungen, offene und geschlossene Punkte.](changelog.html)
-
-</div>
 
 **Herunterladen**: Sie können diesen Implementierungsleitfaden im npm-Format von [hier](../package.tgz) herunterladen.
 
