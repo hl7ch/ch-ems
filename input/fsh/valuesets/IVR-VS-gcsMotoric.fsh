@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "GcsMotoric"
 * title = "IVR GCS Motoric Response"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of GCS observations of the motoric response."
 * compose.include[0].system = "http://snomed.info/sct"

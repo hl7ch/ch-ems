@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVScoldExposure"
 * title = "IVR Cold Exposure"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of possible degrees of frostbite."
 * immutable = false

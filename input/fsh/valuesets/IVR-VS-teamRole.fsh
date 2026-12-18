@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSteamRole"
 * title = "IVR Team Role"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of the crew member's role."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

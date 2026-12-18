@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSwoundTreat"
 * title = "IVR Wound Treatment"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of wound treatment types."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

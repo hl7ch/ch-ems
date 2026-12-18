@@ -5,14 +5,11 @@ This exchange format is established as a standard by the association eCH under t
 
 <div markdown="1" class="stu-note">
 
-This implementation guide is under STU ballot by [HL7 Switzerland](https://www.hl7.ch/) from August 4th, 2026 until September 30th, 2026.
-Please add your feedback via the 'Propose a change'-link in the footer.
-
 [Significant changes, open and closed issues.](changelog.html)
 
 </div>
 
-**Download**: You can download this implementation guide in npm format from [here](package.tgz).
+**Download**: You can download this implementation guide in npm format from [here](../package.tgz).
 
 **Identification**: OID: 2.16.756.5.30.1.143.1.1    
 

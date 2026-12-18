@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSheatExposure"
 * title = "IVR Heat Exposure"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of degrees of burning."
 * immutable = false

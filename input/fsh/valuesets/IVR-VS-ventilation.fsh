@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSventilation"
 * title = "IVR Ventilation"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of artificial respiration."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

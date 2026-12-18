@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSsymptom"
 * title = "IVR Symptom"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of symptoms of a patient."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

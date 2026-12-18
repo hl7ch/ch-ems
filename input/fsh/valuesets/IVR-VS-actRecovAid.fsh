@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "ActRecovAid"
 * title = "IVR Recovery Aid"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of tools used during the rescue and transportation of the patient."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

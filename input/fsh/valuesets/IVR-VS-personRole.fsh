@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "Ech0207personRole"
 * title = "IVR Person Role"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of roles of other persons involved in the event or in connection with the patient."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

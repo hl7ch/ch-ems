@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "EmergDoctSystem"
 * title = "IVR Emergency Doctor System"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of types of emergency doctor systems."
 * immutable = false

@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSprocAirType"
 * title = "IVR Procedure Airway Type"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of procedures for securing the airway."
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"

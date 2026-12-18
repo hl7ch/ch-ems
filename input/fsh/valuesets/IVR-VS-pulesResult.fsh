@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSpulesResult"
 * title = "IVR Pulse Result"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of pulse findings."
 * compose.include.system = "http://snomed.info/sct"

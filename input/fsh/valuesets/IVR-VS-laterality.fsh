@@ -3,7 +3,7 @@ InstanceOf: ValueSet
 Usage: #definition
 * name = "IVRVSlaterality"
 * title = "IVR Laterality"
-* status = #draft
+* status = #active
 * experimental = false
 * description = "List of laterality codes"
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-supplement"
