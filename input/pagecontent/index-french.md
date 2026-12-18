@@ -4,7 +4,11 @@ Le projet est sous le patronage de l'"Interverband für Rettungswesen".
 Ce format d’échange est défini comme standard par l’association eCH sous le numéro [eCH-0207](https://www.ech.ch/de/ech/ech-0207/), ainsi que par le groupe d’utilisateurs HL7 Suisse sous le nom [CH EMS](https://fhir.ch/).
 
 
+<div markdown="1" class="stu-note">
+
 [Changements significatifs, points ouverts et fermés.](changelog.html)
+
+</div>
 
 **Télécharger**: Vous pouvez télécharger ce guide de mise en œuvre au format npm à partir d'[ici](../package.tgz).
 
