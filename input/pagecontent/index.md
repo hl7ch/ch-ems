@@ -3,7 +3,11 @@ This FHIR implementation guide defines a standardised information workflow appli
 The project is under the leadership of the "Interverband für Rettungswesen".    
 This exchange format is established as a standard by the association eCH under the number [eCH-0207](https://www.ech.ch/de/ech/ech-0207/), and by the HL7 User Group Switzerland under the name [CH EMS](https://fhir.ch/).
 
+<div markdown="1" class="stu-note">
+
 [Significant changes, open and closed issues.](changelog.html)
+
+</div>
 
 **Download**: You can download this implementation guide in npm format from [here](../package.tgz).
 
